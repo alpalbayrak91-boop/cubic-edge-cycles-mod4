@@ -81,8 +81,15 @@ configurations with gaps have counterexamples), so any proof has to use that C i
 
 ## Files
 
-The full proofs and the audit reports (in Turkish, about 190 KB) are being cleaned for release in this repository.
-`COMMITMENTS.sha256` lists the SHA-256 digests of the eight files as they stood on 25 December 2026.
+`proofs/tr/` holds the four proof files and the four audit reports in the original Turkish, cleaned of internal paths
+and names, with the repairs from the audits worked into the text. `proofs/en/` holds English translations. Both were
+prepared by an AI agent on 25 December 2026 and added here on 31 December 2026. The translations have not been
+compared line by line with the Turkish by anyone else; where they differ, the Turkish text governs.
+
+`COMMITMENTS.sha256` lists the SHA-256 digests of the eight internal files as they stood on 25 December 2026. The
+cleaned files have different digests. Two things to know when reading them together: the even-c tree-bridge proof
+gained dated additions after the commitment, and its audit report covers Sections 1 and 3 to 5 of two earlier drafts,
+not Section 2 and not the later additions. Each audit file states its own scope.
 
 ## Licence
 
